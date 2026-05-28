@@ -9,19 +9,20 @@ Based in Trinidad & Tobago 🇹🇹
 ```text
 🔭 Building the backend for MyLogs: a flexible logger for all your activities (built with Deno, Hono and TypeScript)
 🌱 Deepening my backend knowledge and experience in Python, Go and Deno
-📖 Open to new opportunities (open source contributions, new roles, freelancing and other collaborations)
+📖 Open to new opportunities (freelancing, open source contributions, and other collaborations)
 ```
 
 ## What I bring
 
 - **7+ years of full-stack experience** delivering for both clients and employers
 - **Deep experience in remote-first, async environments** across globally distributed teams
-- Experience across a **wide array of languages and frameworks** including JavaScript, TypeScript, PHP, Go, Python, React, Node.js and more
+- Experience across a **wide array of languages and frameworks** including JavaScript, TypeScript, PHP, Python, Go, React, Node.js and more
 - A track record of **translating ambiguous requirements into clear, concrete solutions**
 - **Building internal tooling and systems** that improve developer workflows and scale reliably
 - **Managing stakeholder expectations** across technical and non-technical audiences
 
 ## Featured Projects
+- **[Jane](https://github.com/rezziemaven/jane):** A simple Static Site Generator using markdown content built with Python, à la Hugo (built with Go) or Jekyll (built with Ruby).
 - **[noodle-ai-agent](https://github.com/rezziemaven/noodle-ai-agent):** An AI Agent written in Python for performing coding tasks in a specified working directory. Adds ability to switch between the Gemini and Ollama SDKs, log function calls and token usage in verbose mode, and more!
 - **[brutils](https://github.com/rezziemaven/brutils):** CLI tooling for Docker-based WordPress development with Roots Bedrock configurations
 - **[WP Templates](https://github.com/rezziemaven/wp-template):** CLI tooling for adding a simple README.md, .gitignore and composer.json to your custom WordPress theme or plugin
