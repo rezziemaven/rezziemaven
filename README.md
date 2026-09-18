@@ -1,7 +1,7 @@
 ![Pixellated banner image](./images/banner-v3.jpeg)
 # Hi, I'm Rezzie 👋🏽☺️ 
 
-I'm a **Senior Software Engineer** with 7+ years professional experience building WordPress platforms, internal tooling, and full-stack web applications. 
+I'm a **Software Engineer** with 7+ years professional experience building WordPress platforms, internal tooling, and full-stack web applications. 
 Based in Trinidad & Tobago 🇹🇹
 
 ## I'm currently ...
